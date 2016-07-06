@@ -6,9 +6,9 @@ Welcome to the USB-Rubber-Ducky wiki!
 
 2. unzip USB rubber ducky
 
-3. head to $INSTALL_PATH\USB-Rubber-Ducky-master\USB-Rubber-Ducky-master\Encoder>
+3. head to `$INSTALL_PATH\USB-Rubber-Ducky-master\USB-Rubber-Ducky-master\Encoder>`
 
-4. compile the duckyscript into a bin file: java -jar encoder.jar -i keys.txt
+4. compile the duckyscript into a bin file: `java -jar encoder.jar -i keys.txt`
 
 5. copy the inject.bin file to the SD card
 
